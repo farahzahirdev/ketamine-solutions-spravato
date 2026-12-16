@@ -100,7 +100,27 @@ html {
   }
 }
 
-@media (max-width: 1023px) and (min-height: 501px), (max-width: 559px) {
+/* Phones: light wash over the photo, slightly stronger than the IV page hero */
+@media (max-width: 559px), (max-width: 767px) and (min-height: 501px) {
+  .hero {
+    min-height: clamp(580px, 72vh, 720px);
+  }
+
+  .hero-photo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      180deg,
+      rgb(248 250 251 / 0.97) 0%,
+      rgb(248 250 251 / 0.94) 42%,
+      rgb(236 241 244 / 0.85) 68%,
+      rgb(248 250 251 / 0.67) 100%
+    );
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) and (min-height: 501px) {
   .hero-photo {
     -webkit-mask-image: linear-gradient(to bottom, transparent, #000 22%);
     mask-image: linear-gradient(to bottom, transparent, #000 22%);

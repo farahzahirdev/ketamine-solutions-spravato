@@ -5,11 +5,11 @@ import { site } from "@/content/site";
 import { BrandText } from "./BrandText";
 import { CtaPair } from "./CtaPair";
 
-/** Phones: copy sits on a sky tone that fades into the photo. Desktop: photo fills the section. */
+/** Phones: photo sits behind the copy under a light wash, as on the IV page. Tablet: photo below the copy. Desktop: photo fills the section. */
 export function Hero() {
   return (
-    <section aria-labelledby="hero-heading" className="relative -mt-[5.25rem] overflow-hidden bg-[#d5d8e2] pt-[5.25rem]">
-      <div className="wrap relative z-10 text-center lg:text-left phonewide:text-left pb-2 pt-8 sm:pt-12 lg:flex lg:min-h-[min(max(42rem,36vw),calc(100vh-5.25rem))] lg:flex-col lg:justify-center lg:py-16 phonewide:pb-5 phonewide:pt-3">
+    <section aria-labelledby="hero-heading" className="hero relative -mt-[5.25rem] overflow-hidden bg-[#d5d8e2] pt-[5.25rem]">
+      <div className="wrap relative z-10 text-center lg:text-left phonewide:text-left pb-10 pt-8 sm:pt-12 md:pb-2 lg:flex lg:min-h-[min(max(42rem,36vw),calc(100vh-5.25rem))] lg:flex-col lg:justify-center lg:py-16 phonewide:pb-5 phonewide:pt-3">
         <div className="lg:max-w-[26rem] xl:max-w-[35rem] phonewide:max-w-[48%]">
           <p className="font-medium text-bt-ink phonewide:hidden">{copy.hero.tagline}</p>
           <h1
@@ -30,7 +30,7 @@ export function Hero() {
           </ul>
         </div>
       </div>
-      <div className="hero-photo relative -mt-4 h-72 sm:h-96 lg:absolute lg:inset-0 lg:mt-0 lg:h-auto phonewide:absolute phonewide:inset-0 phonewide:mt-0 phonewide:h-auto">
+      <div className="hero-photo absolute inset-0 md:relative md:inset-auto md:-mt-4 md:h-96 lg:absolute lg:inset-0 lg:mt-0 lg:h-auto phonewide:absolute phonewide:inset-0 phonewide:mt-0 phonewide:h-auto">
         <Image
           src={site.images.hero}
           alt=""
@@ -38,7 +38,7 @@ export function Hero() {
           priority
           quality={92}
           sizes="(max-width: 1023px) 180vw, 100vw"
-          className="object-cover object-[78%_60%] lg:object-[60%_0%] phonewide:object-[60%_0%]"
+          className="object-cover object-[80%_10%] md:object-[78%_60%] lg:object-[60%_0%] phonewide:object-[60%_0%]"
         />
       </div>
     </section>

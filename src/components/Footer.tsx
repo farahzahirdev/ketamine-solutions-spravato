@@ -7,7 +7,7 @@ import { BrandText } from "./BrandText";
 /** Same structure and colors as the IV Keta Therapy page footer. */
 export function Footer() {
   return (
-    <footer className="bg-bt-ink pb-28 text-center text-bt-lavender md:pb-8 lg:text-left">
+    <footer className="bg-bt-ink pb-8 text-center text-bt-lavender lg:text-left">
       <div
         className="h-1 bg-[linear-gradient(90deg,transparent,#99afbd_20%,#c5d3db_50%,#99afbd_80%,transparent)]"
         aria-hidden
