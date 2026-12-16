@@ -14,7 +14,7 @@ export const site = {
     "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d81a6a79-a74a-44b7-822c-0dfa3036eaed",
   images: {
     hero: "/images/hero-mist-hq.jpg",
-    device: "/images/spravato-device-hq.jpg",
+    treatmentRoom: "/images/treatment-room.jpg",
     exterior: "/images/clinic-exterior.png",
   },
   ghl: {

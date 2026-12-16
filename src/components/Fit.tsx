@@ -24,12 +24,12 @@ export function Fit() {
         </div>
         <div className="relative aspect-[4/3] overflow-hidden rounded-brand lg:aspect-square">
           <Image
-            src={site.images.device}
-            alt="Person holding a Spravato nasal spray device"
+            src={site.images.treatmentRoom}
+            alt="Treatment room with recliners at the Greenville clinic"
             fill
             quality={92}
-            sizes="(max-width: 1023px) 150vw, 900px"
-            className="object-cover object-[15%_50%]"
+            sizes="(max-width: 1023px) 100vw, 640px"
+            className="object-cover object-[50%_55%]"
           />
         </div>
       </div>
